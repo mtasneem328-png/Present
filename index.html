@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حكايتنا ❤️</title>
+    <style>
+        body { background: #fff0f5; text-align: center; font-family: Arial; overflow-x: hidden; margin: 0; padding: 20px; }
+        /* قلوب بتتحرك في الخلفية */
+        .heart-bg { position: fixed; top: -10%; font-size: 20px; color: rgba(255, 77, 109, 0.3); animation: float 5s linear infinite; z-index: -1; }
+        @keyframes float { to { transform: translateY(110vh) rotate(360deg); } }
+        /* الصورة والعداد */
+        .photo { width: 200px; height: 200px; border-radius: 50%; border: 5px solid #ff4d6d; object-fit: cover; margin: 20px; }
+        .counter { background: white; padding: 20px; border-radius: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); display: inline-block; }
+        h1 { color: #d63384; font-size: 24px; }
+        #days { font-size: 50px; font-weight: bold; color: #ff4d6d; display: block; }
+    </style>
+</head>
+<body>
+    <script>
+        for (let i = 0; i < 20; i++) {
+            let heart = document.createElement('div');
+            heart.className = 'heart-bg';
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = (Math.random() * 3 + 2) + 's';
+            document.body.appendChild(heart);
+        }
+    </script>
+
+    <h1>بحبك اوي ي مودي بجد ربنا يخليك ليا وميحرمنيش منك بجد كل دقيقه بتعدي عليا بتكون احلي دقيقه ع انت جمبي ومعايا فيها شكرا انك ف حياتي❤️ ❤️</h1>
+    
+    <img src="us.jpg" class="photo" alt="حبيبي">
+
+    <div class="counter">
+        <span id="days">0</span>
+        <p>يوم من السعادة معاك</p>
+    </div>
+
+    <script>
+        const startDate = new Date(2025, 10, 21); // تاريخ 21 نوفمبر 2025
+        const diff = Math.floor((new Date() - startDate) / (1000 * 60 * 60 * 24));
+        document.getElementById('days').innerText = diff;
+    </script>
+</body>
+</html>
