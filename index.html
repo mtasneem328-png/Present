@@ -5,42 +5,45 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>حكايتنا ❤️</title>
     <style>
-        body { background: #fff0f5; text-align: center; font-family: Arial; overflow-x: hidden; margin: 0; padding: 20px; }
-        /* قلوب بتتحرك في الخلفية */
-        .heart-bg { position: fixed; top: -10%; font-size: 20px; color: rgba(255, 77, 109, 0.3); animation: float 5s linear infinite; z-index: -1; }
-        @keyframes float { to { transform: translateY(110vh) rotate(360deg); } }
-        /* الصورة والعداد */
-        .photo { width: 200px; height: 200px; border-radius: 50%; border: 5px solid #ff4d6d; object-fit: cover; margin: 20px; }
-        .counter { background: white; padding: 20px; border-radius: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); display: inline-block; }
-        h1 { color: #d63384; font-size: 24px; }
-        #days { font-size: 50px; font-weight: bold; color: #ff4d6d; display: block; }
+        body { background: #fff0f5; text-align: center; font-family: Arial; margin: 0; padding: 20px; }
+        .photo-container { margin-bottom: 30px; background: white; padding: 15px; border-radius: 20px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); display: inline-block; width: 90%; max-width: 350px; }
+        .photo { width: 100%; border-radius: 15px; object-fit: cover; }
+        .caption { color: #d63384; font-size: 18px; margin-top: 10px; font-weight: bold; }
+        h1 { color: #d63384; }
+        #days-count { font-size: 30px; color: #ff4d6d; font-weight: bold; }
     </style>
 </head>
 <body>
-    <script>
-        for (let i = 0; i < 20; i++) {
-            let heart = document.createElement('div');
-            heart.className = 'heart-bg';
-            heart.innerHTML = '❤️';
-            heart.style.left = Math.random() * 100 + 'vw';
-            heart.style.animationDuration = (Math.random() * 3 + 2) + 's';
-            document.body.appendChild(heart);
-        }
-    </script>
 
-    <h1>بحبك اوي ي مودي بجد ربنا يخليك ليا وميحرمنيش منك بجد كل دقيقه بتعدي عليا بتكون احلي دقيقه ع انت جمبي ومعايا فيها شكرا انك ف حياتي❤️ ❤️</h1>
-    
-    <img src="us.jpg" class="photo" alt="حبيبي">
+    <h1>حبيب قلبي وحياتي كلها بجد بحبك اوييييي ي مودي ربنا يخليك ليا وميحرمنيش منك ابدااا بجد انت بقيت حياتي ودنيتي يارب ع طول معايا وربنا يديمك ف حياتي ع هي منورة بيك ونازله بيك مش بغيرك❤️ ❤️</h1>
+    <div id="days-count"> جاري حساب الأيام... </div>
+    <br>
 
-    <div class="counter">
-        <span id="days">0</span>
-        <p>يوم من السعادة معاك</p>
+    <div class="photo-container">
+        <img src="1.jpg" class="photo">
+        <p class="caption"> ❤️🥰اول صورة لينا واول مرة ناكل فيها من وهمي بجد كان يوم جامد  </p>
+    </div>
+
+    <div class="photo-container">
+        <img src="2.jpg" class="photo">
+        <p class="caption"> اكتر صورة بحبها ع اولا انت فيها ثانيا ع كل ما ابص فيها عمري ما ازهق بحس ان وانا ببص عليها ببقا مبسوطه❤️😍</p>
+    </div>
+
+    <div class="photo-container">
+        <img src="3.jpg" class="photo">
+        <p class="caption"> I love you My Soulmate ❤️🫂</p>
+    </div>
+
+    <div class="photo-container">
+        <img src="4.jpg" class="photo">
+        <p class="caption"> ❤️💫بحبك إلى اللانهاية وما بعدها </p>
     </div>
 
     <script>
-        const startDate = new Date(2025, 10, 21); // تاريخ 21 نوفمبر 2025
+        const startDate = new Date(2025, 10, 21); 
         const diff = Math.floor((new Date() - startDate) / (1000 * 60 * 60 * 24));
-        document.getElementById('days').innerText = diff;
+        document.getElementById('days-count').innerText = diff + " يوم من الحب";
     </script>
 </body>
 </html>
+
